@@ -1,0 +1,12 @@
+Basta impedir que a VPN configure uma rota padrão:
+
+```sh
+nmcli connection modify "NOME_DA_VPN" ipv4.never-default  yes
+```
+
+Reiniciar VPN
+
+```sh
+nmcli connection down "NOME_DA_VPN"
+nmcli connection up "NOME_DA_VPN"
+```
